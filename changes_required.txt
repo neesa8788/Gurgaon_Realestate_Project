@@ -1,0 +1,63 @@
+2. Market Logic in the Data
+Pricing Clusters: Properties in Golf Course Road and DLF Phases are priced higher than New Gurgaon and Sohna Road, mirroring actual market premiums.
+
+Appreciation: Prices include an annual appreciation factor of approximately 12% to allow for Year-over-Year trend analysis.
+
+Property Specs: Villas and Penthouses have larger areas and higher amenity scores compared to Studios or Apartments.
+
+3. Recommended Power BI Measures
+To make your dashboard "detailed," you can create these DAX measures:
+
+Average Price per SqFt: AVERAGE('Table'[Price_Per_SqFt])
+
+Total Inventory Value: SUM('Table'[Price_INR_Cr])
+
+Appreciation Rate: Use the Listing_Date to compare the average Price_Per_SqFt in 2024 vs. 2020.
+
+Supply Mix: A Pie Chart showing the distribution of Status (Ready vs. Under Construction).
+
+The file is ready for import. Ensure you set the Listing_Date column to Date type in Power BI to enable the automatic date hierarchy.
+
+
+
+2. Builder Brand Tiering (Logic Used)
+To make your Power BI dashboard insightful, the dataset follows this hierarchy:
+
+Tier 1 (Premium): DLF, M3M, Godrej Properties, Tata Housing, Emaar India, Sobha Ltd, Birla Estates.
+
+Tier 2 (Mid-Range): Vatika Group, Central Park, Mahindra Lifespaces, Bestech, Adani Realty, Paras Buildtech, Conscient.
+
+Tier 3 (Budget/Emerging): Signature Global, Tulip Infratech, Puri Constructions, SS Group, Mapsko, ROF Group, Pyramid.
+
+3. Dashboard Visual Ideas with "Builder Name"
+With the addition of the Builder column, you can now create:
+
+Builder Market Share: A Treemap showing which builder has the most listings in the dataset.
+
+Brand Premium Analysis: A Bar Chart comparing Price_Per_SqFt by Builder_Name. (e.g., How much more does a DLF apartment cost compared to a Signature Global one in the same year?)
+
+Delivery Timeline: A Matrix visual with Builder_Name on rows and Possession_Year on columns to show the project pipeline.
+
+Amenity vs. Brand: A Scatter Plot showing Amenities_Score (X-axis) vs Price_INR_Cr (Y-axis), colored by Builder_Tier.
+
+
+
+With this "Sold" data, you can now add these high-impact visuals to your dashboard:Sales Velocity Gauge: A gauge visual showing the average Days_to_Sell. You can filter this by Locality to see which areas are "hottest."Absorption Rate: A line chart showing Listing_Date vs Sold_Date to see how the market inventory is being cleared over time.Inventory Status: A Funnel Chart showing: Total Listings $\rightarrow$ Active Listings $\rightarrow$ Sold Listings.Revenue Realized: A KPI card summing Price_INR_Cr where Is_Sold = "Yes".
+
+
+Power BI Setup Tip:
+When importing, Power BI might read "N/A" in Days_to_Sell as text. In Power Query, replace "N/A" with null and change the data type to Whole Number. This will allow you to calculate averages correctly without errors.
+
+
+
+delete possession year column
+10+ years  and 5-10 years k liye transaction type ressale karna hoga
+
+sold date and days to sell me null hanadling
+
+property category 
+low-range		<1 cr
+mid range		1cr - 5cr
+premium			6 cr -15 cr
+luxury			16 cr - 30 cr
+ultra luxury	> 30 cr

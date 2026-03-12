@@ -1,0 +1,151 @@
+Property_ID,Listing_Date,Builder_Name,Builder_Tier,Locality,Sector,Property_Type,BHK,Total_Area_SqFt,Price_INR_Cr,Price_Per_SqFt,Status,Furnishing,Construction_Age,Amenities_Score,Transaction_Type,Floor_Number,Facing,Is_Sold,Sold_Date,Days_to_Sell,Sold_Year,Sold_Month,Property_category
+GUR001,2024-08-02,Tulip Infratech,Tier 3,Golf Course Road,Sector 42,Apartment,4,2304,7.75,33628,Ready to Move,Unfurnished,10+ Years,8,Resale,33,North,Yes,2024-09-09,38.0,2024.0,9.0,Premium
+GUR002,2024-02-24,Bestech,Tier 2,Golf Course Extension,Sector 67,Villa,4,5952,29.31,49238,Under Construction,Unfurnished,New Launch,6,Resale,25,East,Yes,2024-06-04,101.0,2024.0,6.0,Luxury
+GUR003,2023-01-06,Conscient,Tier 2,DLF City,DLF Phase 3,Apartment,3,2061,6.44,31264,Under Construction,Fully Furnished,New Launch,4,New Launch,13,East,Yes,2023-06-30,175.0,2023.0,6.0,Premium
+GUR004,2021-04-04,Signature Global,Tier 3,Southern Peripheral Road,Sector 70,Independent Floor,2,1294,1.27,9804,Under Construction,Semi-Furnished,New Launch,5,Resale,11,South,Yes,2021-10-07,186.0,2021.0,10.0,Mid-range
+GUR005,2021-12-01,Sobha Ltd,Tier 1,Dwarka Expressway,Sector 113,Penthouse,4,5000,13.17,26341,Ready to Move,Semi-Furnished,0-2 Years,7,New Launch,5,South,No,,,,,Premium
+GUR006,2024-03-07,Tata Housing,Tier 1,Southern Peripheral Road,Sector 71,Apartment,4,2668,6.3,23630,Ready to Move,Semi-Furnished,5-10 Years,7,Resale,24,South,No,,,,,Premium
+GUR007,2021-10-11,DLF,Tier 1,New Gurgaon,Sector 92,Independent Floor,2,1420,1.47,10359,Under Construction,Semi-Furnished,New Launch,8,New Launch,1,East,Yes,2022-03-27,167.0,2022.0,3.0,Mid-range
+GUR008,2024-10-28,Puri Constructions,Tier 3,New Gurgaon,Sector 85,Apartment,3,1770,1.83,10343,Under Construction,Fully Furnished,New Launch,8,New Launch,33,South,Yes,2024-12-09,42.0,2024.0,12.0,Mid-range
+GUR009,2021-11-10,Conscient,Tier 2,Sohna Road,Sector 48,Independent Floor,2,1406,1.55,10999,Ready to Move,Semi-Furnished,5-10 Years,4,Resale,4,South,No,,,,,Mid-range
+GUR010,2025-12-04,Tata Housing,Tier 1,New Gurgaon,Sector 82,Independent Floor,4,2984,4.91,16453,Under Construction,Semi-Furnished,New Launch,8,Resale,35,South,No,,,,,Mid-range
+GUR011,2024-12-31,ROF Group,Tier 3,Sohna Road,Sector 33,Apartment,4,2660,3.42,12865,Ready to Move,Unfurnished,5-10 Years,4,Resale,1,East,Yes,2025-06-05,156.0,2025.0,6.0,Mid-range
+GUR012,2024-12-20,DLF,Tier 1,Southern Peripheral Road,Sector 69,Independent Floor,2,1362,3.12,22908,Under Construction,Fully Furnished,New Launch,7,New Launch,16,South-West,Yes,2025-05-30,161.0,2025.0,5.0,Mid-range
+GUR013,2025-07-12,Sobha Ltd,Tier 1,Dwarka Expressway,Sector 106,Apartment,3,1965,5.68,28928,Ready to Move,Unfurnished,0-2 Years,9,Resale,13,South,Yes,2025-10-21,101.0,2025.0,10.0,Premium
+GUR014,2024-01-04,Mahindra Lifespaces,Tier 2,Dwarka Expressway,Sector 106,Apartment,2,1326,2.86,21551,Ready to Move,Unfurnished,0-2 Years,4,Resale,27,South-West,No,,,,,Mid-range
+GUR015,2023-09-13,Tulip Infratech,Tier 3,Golf Course Extension,Sector 66,Apartment,3,1851,4.18,22574,Under Construction,Fully Furnished,New Launch,6,New Launch,10,South,Yes,2024-02-17,157.0,2024.0,2.0,Mid-range
+GUR016,2022-08-31,Adani Realty,Tier 2,Golf Course Extension,Sector 61,Apartment,3,1692,3.54,20931,Under Construction,Unfurnished,New Launch,8,Resale,5,East,Yes,2023-01-23,145.0,2023.0,1.0,Mid-range
+GUR017,2024-10-14,Adani Realty,Tier 2,DLF City,DLF Phase 2,Apartment,4,2240,8.65,38600,Under Construction,Semi-Furnished,New Launch,9,Resale,21,South,Yes,2025-01-17,95.0,2025.0,1.0,Premium
+GUR018,2022-06-28,Mahindra Lifespaces,Tier 2,Dwarka Expressway,Sector 106,Apartment,2,1104,1.76,15966,Ready to Move,Semi-Furnished,2-5 Years,4,Resale,16,North-West,Yes,2022-08-15,48.0,2022.0,8.0,Mid-range
+GUR019,2022-08-07,ROF Group,Tier 3,Golf Course Extension,Sector 66,Apartment,4,2740,4.55,16589,Under Construction,Unfurnished,New Launch,9,New Launch,8,East,No,,,,,Mid-range
+GUR020,2025-03-01,Adani Realty,Tier 2,New Gurgaon,Sector 83,Apartment,3,1806,2.7,14940,Under Construction,Unfurnished,New Launch,8,New Launch,18,North,Yes,2025-03-29,28.0,2025.0,3.0,Mid-range
+GUR021,2021-01-08,Mahindra Lifespaces,Tier 2,Sohna Road,Sector 48,Apartment,3,2073,2.59,12494,Ready to Move,Fully Furnished,0-2 Years,4,Resale,35,North,No,,,,,Mid-range
+GUR022,2025-09-06,Vatika Group,Tier 2,Sohna Road,Sector 48,Apartment,2,1282,2.32,18087,Ready to Move,Semi-Furnished,0-2 Years,9,Resale,16,West,Yes,2026-02-11,158.0,2026.0,2.0,Mid-range
+GUR023,2025-06-27,Signature Global,Tier 3,DLF City,DLF Phase 2,Apartment,3,2250,8.13,36148,Ready to Move,Unfurnished,2-5 Years,6,New Launch,3,South-West,No,,,,,Premium
+GUR024,2022-04-01,Birla Estates,Tier 1,Golf Course Extension,Sector 66,Independent Floor,2,1214,3.12,25699,Ready to Move,Semi-Furnished,5-10 Years,7,Resale,33,South-East,Yes,2022-05-03,32.0,2022.0,5.0,Mid-range
+GUR025,2024-10-23,DLF,Tier 1,DLF City,DLF Phase 5,Apartment,3,1785,8.89,49800,Under Construction,Fully Furnished,New Launch,7,New Launch,28,East,Yes,2025-02-03,103.0,2025.0,2.0,Premium
+GUR026,2023-02-28,Paras Buildtech,Tier 2,New Gurgaon,Sector 83,Apartment,4,2748,3.34,12137,Ready to Move,Semi-Furnished,10+ Years,6,Resale,8,North-East,Yes,2023-09-01,185.0,2023.0,9.0,Mid-range
+GUR027,2023-11-05,Paras Buildtech,Tier 2,Sohna Road,Sector 33,Apartment,2,1198,1.84,15352,Under Construction,Fully Furnished,New Launch,9,New Launch,26,North,No,,,,,Mid-range
+GUR028,2022-09-15,Adani Realty,Tier 2,Sohna Road,Sector 48,Villa,5,6690,14.6,21823,Ready to Move,Fully Furnished,10+ Years,8,Resale,6,North-East,No,,,,,Premium
+GUR029,2023-11-22,Birla Estates,Tier 1,Southern Peripheral Road,Sector 71,Apartment,3,1821,4.41,24214,Ready to Move,Fully Furnished,0-2 Years,7,Resale,30,South-East,Yes,2024-04-06,136.0,2024.0,4.0,Mid-range
+GUR030,2025-12-20,SS Group,Tier 3,Southern Peripheral Road,Sector 70,Apartment,2,1174,2.09,17819,Ready to Move,Unfurnished,0-2 Years,10,Resale,34,South-West,No,,,,,Mid-range
+GUR031,2021-04-13,Signature Global,Tier 3,New Gurgaon,Sector 83,Apartment,3,2160,1.56,7245,Under Construction,Fully Furnished,New Launch,10,New Launch,29,West,Yes,2021-10-29,199.0,2021.0,10.0,Mid-range
+GUR032,2025-03-04,Conscient,Tier 2,DLF City,DLF Phase 4,Apartment,4,2480,10.87,43812,Under Construction,Fully Furnished,New Launch,9,New Launch,16,North-East,Yes,2025-04-07,34.0,2025.0,4.0,Premium
+GUR033,2022-11-19,M3M,Tier 1,Sohna Road,Sector 47,Apartment,2,1460,2.47,16914,Under Construction,Unfurnished,New Launch,7,Resale,27,South-East,Yes,2023-03-20,121.0,2023.0,3.0,Mid-range
+GUR034,2025-04-26,Pyramid,Tier 3,New Gurgaon,Sector 82,Villa,5,5515,11.07,20064,Under Construction,Semi-Furnished,New Launch,10,Resale,32,South,No,,,,,Premium
+GUR035,2022-07-13,Godrej Properties,Tier 1,Dwarka Expressway,Sector 113,Villa,5,7350,22.96,31245,Under Construction,Fully Furnished,New Launch,7,Resale,6,South-East,Yes,2022-11-05,115.0,2022.0,11.0,Luxury
+GUR036,2021-10-05,Godrej Properties,Tier 1,DLF City,DLF Phase 4,Apartment,2,1332,4.35,32629,Under Construction,Semi-Furnished,New Launch,7,Resale,35,North,Yes,2021-11-09,35.0,2021.0,11.0,Mid-range
+GUR037,2022-12-18,ROF Group,Tier 3,Golf Course Extension,Sector 61,Apartment,2,1226,2.12,17294,Ready to Move,Fully Furnished,2-5 Years,8,Resale,14,South-West,Yes,2023-05-03,136.0,2023.0,5.0,Mid-range
+GUR038,2024-12-03,Emaar India,Tier 1,Sohna Road,Sector 49,Studio,1,658,1.73,26264,Ready to Move,Fully Furnished,0-2 Years,7,New Launch,26,South,Yes,2025-03-07,94.0,2025.0,3.0,Mid-range
+GUR039,2021-06-05,Birla Estates,Tier 1,New Gurgaon,Sector 83,Apartment,4,2812,3.49,12415,Ready to Move,Fully Furnished,10+ Years,7,Resale,1,South-East,Yes,2021-07-07,32.0,2021.0,7.0,Mid-range
+GUR040,2025-08-12,Mahindra Lifespaces,Tier 2,Dwarka Expressway,Sector 102,Villa,5,7310,24.38,33353,Ready to Move,Semi-Furnished,5-10 Years,9,Resale,28,North-East,Yes,2026-01-11,152.0,2026.0,1.0,Luxury
+GUR041,2022-10-23,Signature Global,Tier 3,DLF City,DLF Phase 2,Apartment,3,1836,4.61,25118,Under Construction,Unfurnished,New Launch,6,New Launch,14,North-West,Yes,2023-01-29,98.0,2023.0,1.0,Mid-range
+GUR042,2025-06-22,Adani Realty,Tier 2,Sohna Road,Sector 49,Penthouse,5,5920,15.38,25978,Ready to Move,Semi-Furnished,2-5 Years,4,Resale,31,South-West,No,,,,,Luxury
+GUR043,2023-07-07,M3M,Tier 1,DLF City,DLF Phase 1,Apartment,2,1256,5.7,45381,Under Construction,Fully Furnished,New Launch,7,New Launch,23,South-West,Yes,2023-11-07,123.0,2023.0,11.0,Premium
+GUR044,2022-07-09,Sobha Ltd,Tier 1,Sohna Road,Sector 49,Apartment,2,1480,2.67,18069,Ready to Move,Semi-Furnished,2-5 Years,7,New Launch,7,South,No,,,,,Mid-range
+GUR045,2022-08-30,DLF,Tier 1,Golf Course Extension,Sector 65,Penthouse,4,4160,16.96,40773,Ready to Move,Fully Furnished,5-10 Years,8,Resale,7,North,Yes,2022-10-16,47.0,2022.0,10.0,Luxury
+GUR046,2024-03-21,Mahindra Lifespaces,Tier 2,Sohna Road,Sector 33,Apartment,2,1228,2.33,18935,Under Construction,Fully Furnished,New Launch,4,Resale,10,West,Yes,2024-04-23,33.0,2024.0,4.0,Mid-range
+GUR047,2025-07-20,M3M,Tier 1,New Gurgaon,Sector 85,Apartment,3,2115,4.04,19080,Ready to Move,Semi-Furnished,10+ Years,10,Resale,20,North,Yes,2025-11-25,128.0,2025.0,11.0,Mid-range
+GUR048,2024-06-02,Tulip Infratech,Tier 3,Southern Peripheral Road,Sector 69,Villa,5,7190,16.51,22957,Ready to Move,Semi-Furnished,0-2 Years,5,New Launch,19,North,Yes,2024-09-29,119.0,2024.0,9.0,Luxury
+GUR049,2022-04-20,SS Group,Tier 3,Sohna Road,Sector 49,Apartment,2,1234,1.44,11676,Ready to Move,Unfurnished,0-2 Years,7,New Launch,10,East,Yes,2022-10-17,180.0,2022.0,10.0,Mid-range
+GUR050,2021-05-03,Conscient,Tier 2,Golf Course Extension,Sector 65,Villa,5,6620,19.59,29596,Under Construction,Fully Furnished,New Launch,9,New Launch,29,East,No,,,,,Luxury
+GUR051,2024-05-09,Mapsko,Tier 3,Golf Course Road,Sector 54,Apartment,2,1216,4.31,35481,Ready to Move,Semi-Furnished,5-10 Years,10,Resale,18,West,Yes,2024-07-07,59.0,2024.0,7.0,Mid-range
+GUR052,2024-04-13,SS Group,Tier 3,Dwarka Expressway,Sector 113,Apartment,3,1896,3.18,16793,Ready to Move,Fully Furnished,10+ Years,6,Resale,3,South-West,Yes,2024-07-10,88.0,2024.0,7.0,Mid-range
+GUR053,2021-06-30,Conscient,Tier 2,Sohna Road,Sector 49,Apartment,4,2200,2.72,12378,Under Construction,Fully Furnished,New Launch,7,New Launch,29,North,Yes,2021-10-15,107.0,2021.0,10.0,Mid-range
+GUR054,2022-02-21,SS Group,Tier 3,Sohna Road,Sector 48,Independent Floor,3,1743,1.66,9500,Ready to Move,Fully Furnished,2-5 Years,9,New Launch,6,South,Yes,2022-03-11,18.0,2022.0,3.0,Mid-range
+GUR055,2025-09-20,ROF Group,Tier 3,Golf Course Road,Sector 54,Independent Floor,3,2199,7.18,32631,Under Construction,Unfurnished,New Launch,7,New Launch,10,South-East,No,,,,,Premium
+GUR056,2022-01-26,Tulip Infratech,Tier 3,New Gurgaon,Sector 95,Independent Floor,3,2241,1.87,8322,Under Construction,Semi-Furnished,New Launch,6,New Launch,32,West,Yes,2022-02-10,15.0,2022.0,2.0,Mid-range
+GUR057,2023-07-04,Adani Realty,Tier 2,New Gurgaon,Sector 92,Independent Floor,3,1998,2.41,12077,Ready to Move,Semi-Furnished,2-5 Years,9,Resale,21,South-West,Yes,2023-09-16,74.0,2023.0,9.0,Mid-range
+GUR058,2024-12-15,Sobha Ltd,Tier 1,DLF City,DLF Phase 4,Independent Floor,4,2352,10.94,46516,Ready to Move,Semi-Furnished,5-10 Years,7,Resale,34,South-West,No,,,,,Premium
+GUR059,2021-02-01,Paras Buildtech,Tier 2,Southern Peripheral Road,Sector 70,Studio,1,638,0.94,14759,Under Construction,Unfurnished,New Launch,6,New Launch,35,South-East,Yes,2021-08-01,181.0,2021.0,8.0,Low-range
+GUR060,2022-10-11,Signature Global,Tier 3,Southern Peripheral Road,Sector 72,Villa,4,5692,11.73,20605,Under Construction,Fully Furnished,New Launch,5,Resale,29,West,Yes,2022-11-20,40.0,2022.0,11.0,Premium
+GUR061,2024-11-22,Birla Estates,Tier 1,Sohna Road,Sector 47,Apartment,3,1935,4.32,22306,Ready to Move,Unfurnished,10+ Years,8,Resale,6,South-East,Yes,2025-01-22,61.0,2025.0,1.0,Mid-range
+GUR062,2024-06-23,Adani Realty,Tier 2,Southern Peripheral Road,Sector 70,Apartment,3,2139,3.98,18612,Under Construction,Semi-Furnished,New Launch,9,New Launch,35,West,No,,,,,Mid-range
+GUR063,2021-06-01,Puri Constructions,Tier 3,Dwarka Expressway,Sector 109,Villa,5,7265,12.37,17024,Under Construction,Unfurnished,New Launch,5,Resale,25,North-West,No,,,,,Premium
+GUR064,2024-03-23,Birla Estates,Tier 1,Sohna Road,Sector 49,Villa,5,5520,20.24,36669,Ready to Move,Semi-Furnished,10+ Years,8,Resale,23,South,No,,,,,Luxury
+GUR065,2024-07-27,Birla Estates,Tier 1,Golf Course Extension,Sector 67,Penthouse,6,7488,45.21,60377,Ready to Move,Unfurnished,0-2 Years,9,New Launch,9,East,Yes,2024-12-01,127.0,2024.0,12.0,Ultra-luxury
+GUR066,2022-08-28,M3M,Tier 1,Sohna Road,Sector 33,Independent Floor,3,2055,3.5,17049,Under Construction,Semi-Furnished,New Launch,10,New Launch,8,South-West,Yes,2023-01-13,138.0,2023.0,1.0,Mid-range
+GUR067,2021-06-04,ROF Group,Tier 3,Golf Course Extension,Sector 62,Penthouse,5,5925,13.84,23356,Under Construction,Semi-Furnished,New Launch,4,New Launch,25,North-West,Yes,2021-10-13,131.0,2021.0,10.0,Premium
+GUR068,2021-08-10,Adani Realty,Tier 2,Southern Peripheral Road,Sector 70,Independent Floor,4,2532,3.52,13890,Ready to Move,Fully Furnished,0-2 Years,9,New Launch,27,East,Yes,2021-12-21,133.0,2021.0,12.0,Mid-range
+GUR069,2021-10-14,Tata Housing,Tier 1,Golf Course Road,Sector 42,Apartment,2,1374,4.64,33748,Under Construction,Fully Furnished,New Launch,7,New Launch,10,South-East,No,,,,,Mid-range
+GUR070,2024-09-03,Mahindra Lifespaces,Tier 2,Golf Course Road,Sector 54,Apartment,3,1815,7.29,40140,Ready to Move,Semi-Furnished,5-10 Years,10,Resale,4,South-East,Yes,2025-03-12,190.0,2025.0,3.0,Premium
+GUR071,2022-07-20,Pyramid,Tier 3,Golf Course Extension,Sector 61,Apartment,4,2416,4.57,18921,Ready to Move,Fully Furnished,5-10 Years,4,Resale,5,South,Yes,2022-09-05,47.0,2022.0,9.0,Mid-range
+GUR072,2024-04-15,M3M,Tier 1,Golf Course Extension,Sector 62,Independent Floor,4,2200,7.53,34220,Ready to Move,Unfurnished,5-10 Years,7,Resale,9,North,No,,,,,Premium
+GUR073,2023-01-04,Vatika Group,Tier 2,DLF City,DLF Phase 2,Apartment,2,1164,4.12,35434,Ready to Move,Fully Furnished,0-2 Years,9,Resale,29,South,Yes,2023-04-21,107.0,2023.0,4.0,Mid-range
+GUR074,2024-06-13,Vatika Group,Tier 2,Golf Course Road,Sector 53,Apartment,3,1956,7.82,40001,Ready to Move,Semi-Furnished,10+ Years,7,Resale,5,West,Yes,2024-07-18,35.0,2024.0,7.0,Premium
+GUR075,2022-07-18,Mahindra Lifespaces,Tier 2,New Gurgaon,Sector 95,Apartment,4,2740,2.72,9925,Under Construction,Fully Furnished,New Launch,4,Resale,28,South-West,Yes,2023-01-16,182.0,2023.0,1.0,Mid-range
+GUR076,2025-12-24,Tata Housing,Tier 1,Golf Course Extension,Sector 66,Apartment,4,2296,9.19,40040,Under Construction,Fully Furnished,New Launch,9,New Launch,5,East,Yes,2026-02-16,54.0,2026.0,2.0,Premium
+GUR077,2025-08-31,Paras Buildtech,Tier 2,Golf Course Road,Sector 42,Penthouse,4,4736,29.03,61286,Under Construction,Semi-Furnished,New Launch,9,Resale,19,North-East,No,,,,,Luxury
+GUR078,2022-12-22,Tata Housing,Tier 1,Golf Course Road,Sector 43,Apartment,2,1278,5.72,44751,Under Construction,Fully Furnished,New Launch,7,Resale,18,North,Yes,2023-04-25,124.0,2023.0,4.0,Premium
+GUR079,2022-01-05,Puri Constructions,Tier 3,Sohna Road,Sector 49,Apartment,2,1388,1.58,11387,Ready to Move,Unfurnished,0-2 Years,5,New Launch,27,South-West,Yes,2022-06-04,150.0,2022.0,6.0,Mid-range
+GUR080,2022-11-30,Godrej Properties,Tier 1,Golf Course Extension,Sector 65,Independent Floor,4,2808,7.31,26047,Ready to Move,Unfurnished,2-5 Years,7,Resale,18,South-West,No,,,,,Premium
+GUR081,2024-09-17,Bestech,Tier 2,Dwarka Expressway,Sector 113,Apartment,4,2316,4.56,19671,Ready to Move,Unfurnished,10+ Years,6,Resale,26,North,Yes,2024-12-19,93.0,2024.0,12.0,Mid-range
+GUR082,2021-01-16,Pyramid,Tier 3,Golf Course Extension,Sector 65,Apartment,3,1872,2.89,15450,Ready to Move,Fully Furnished,10+ Years,7,Resale,33,North-West,Yes,2021-05-08,112.0,2021.0,5.0,Mid-range
+GUR083,2021-05-28,Bestech,Tier 2,Dwarka Expressway,Sector 102,Independent Floor,3,2091,2.74,13112,Under Construction,Semi-Furnished,New Launch,9,Resale,21,West,Yes,2021-07-11,44.0,2021.0,7.0,Mid-range
+GUR084,2025-06-30,Puri Constructions,Tier 3,New Gurgaon,Sector 92,Apartment,2,1224,1.39,11372,Under Construction,Fully Furnished,New Launch,8,New Launch,15,North-West,Yes,2025-10-02,94.0,2025.0,10.0,Mid-range
+GUR085,2025-05-15,Vatika Group,Tier 2,Golf Course Extension,Sector 61,Apartment,2,1496,4.64,31036,Ready to Move,Unfurnished,0-2 Years,5,Resale,5,West,Yes,2025-07-19,65.0,2025.0,7.0,Mid-range
+GUR086,2025-05-02,Adani Realty,Tier 2,Southern Peripheral Road,Sector 72,Independent Floor,3,2172,4.84,22261,Under Construction,Unfurnished,New Launch,10,New Launch,29,North-East,Yes,2025-09-06,127.0,2025.0,9.0,Mid-range
+GUR087,2025-06-19,Vatika Group,Tier 2,Sohna Road,Sector 47,Apartment,3,1677,2.93,17498,Under Construction,Unfurnished,New Launch,4,New Launch,30,North,No,,,,,Mid-range
+GUR088,2023-07-11,Mahindra Lifespaces,Tier 2,DLF City,DLF Phase 5,Villa,6,7062,41.69,59031,Under Construction,Unfurnished,New Launch,4,Resale,3,South,No,,,,,Ultra-luxury
+GUR089,2024-12-20,Adani Realty,Tier 2,Dwarka Expressway,Sector 113,Apartment,3,1866,3.7,19843,Under Construction,Fully Furnished,New Launch,9,New Launch,5,North-West,Yes,2025-06-14,176.0,2025.0,6.0,Mid-range
+GUR090,2021-07-13,Paras Buildtech,Tier 2,New Gurgaon,Sector 92,Independent Floor,4,2352,1.94,8265,Ready to Move,Fully Furnished,5-10 Years,6,Resale,9,East,No,,,,,Mid-range
+GUR091,2022-09-27,Mahindra Lifespaces,Tier 2,New Gurgaon,Sector 92,Independent Floor,4,2916,3.06,10479,Ready to Move,Semi-Furnished,10+ Years,9,Resale,12,South,Yes,2022-10-16,19.0,2022.0,10.0,Mid-range
+GUR092,2022-12-01,M3M,Tier 1,DLF City,DLF Phase 4,Apartment,3,1725,6.72,38930,Ready to Move,Fully Furnished,5-10 Years,9,Resale,25,West,No,,,,,Premium
+GUR093,2021-11-29,Tulip Infratech,Tier 3,Golf Course Extension,Sector 67,Penthouse,4,4440,10.37,23349,Ready to Move,Semi-Furnished,5-10 Years,7,Resale,35,South,No,,,,,Premium
+GUR094,2022-09-26,Tulip Infratech,Tier 3,DLF City,DLF Phase 4,Apartment,4,2648,6.29,23737,Under Construction,Unfurnished,New Launch,10,Resale,9,North-East,Yes,2023-01-26,122.0,2023.0,1.0,Premium
+GUR095,2021-04-17,Mapsko,Tier 3,Southern Peripheral Road,Sector 72,Independent Floor,4,2728,3.0,10981,Under Construction,Unfurnished,New Launch,4,New Launch,6,South,Yes,2021-09-10,146.0,2021.0,9.0,Mid-range
+GUR096,2025-07-31,SS Group,Tier 3,Dwarka Expressway,Sector 109,Apartment,4,2580,4.38,16973,Ready to Move,Fully Furnished,2-5 Years,6,New Launch,10,West,Yes,2025-09-09,40.0,2025.0,9.0,Mid-range
+GUR097,2021-03-20,Tulip Infratech,Tier 3,Sohna Road,Sector 33,Independent Floor,3,1992,1.86,9330,Ready to Move,Fully Furnished,5-10 Years,4,Resale,8,North-East,Yes,2021-05-12,53.0,2021.0,5.0,Mid-range
+GUR098,2022-05-02,Tata Housing,Tier 1,Sohna Road,Sector 47,Villa,6,8004,20.97,26194,Under Construction,Fully Furnished,New Launch,8,Resale,10,North-East,Yes,2022-09-25,146.0,2022.0,9.0,Luxury
+GUR099,2023-05-30,Tata Housing,Tier 1,Golf Course Road,Sector 53,Apartment,4,2284,10.86,47542,Under Construction,Fully Furnished,New Launch,7,Resale,25,South-West,Yes,2023-10-21,144.0,2023.0,10.0,Premium
+GUR100,2021-03-31,Puri Constructions,Tier 3,Southern Peripheral Road,Sector 72,Penthouse,5,4670,7.33,15697,Ready to Move,Fully Furnished,5-10 Years,10,Resale,12,South-West,Yes,2021-07-14,105.0,2021.0,7.0,Premium
+GUR101,2024-11-25,Signature Global,Tier 3,Dwarka Expressway,Sector 106,Penthouse,5,4590,10.72,23354,Ready to Move,Semi-Furnished,2-5 Years,10,New Launch,33,South-East,No,,,,,Premium
+GUR102,2025-07-28,Conscient,Tier 2,New Gurgaon,Sector 92,Villa,5,6410,15.84,24709,Ready to Move,Semi-Furnished,5-10 Years,10,Resale,29,South-East,Yes,2025-11-14,109.0,2025.0,11.0,Luxury
+GUR103,2022-11-26,Mahindra Lifespaces,Tier 2,Golf Course Extension,Sector 66,Independent Floor,4,2472,5.73,23166,Under Construction,Fully Furnished,New Launch,4,New Launch,21,East,Yes,2023-01-26,61.0,2023.0,1.0,Premium
+GUR104,2021-06-13,Adani Realty,Tier 2,Sohna Road,Sector 49,Penthouse,4,5012,8.92,17798,Under Construction,Semi-Furnished,New Launch,4,New Launch,18,North,No,,,,,Premium
+GUR105,2021-06-03,Conscient,Tier 2,Southern Peripheral Road,Sector 72,Penthouse,4,3660,6.88,18803,Under Construction,Semi-Furnished,New Launch,4,New Launch,25,North,Yes,2021-11-30,180.0,2021.0,11.0,Premium
+GUR106,2024-05-24,Puri Constructions,Tier 3,Golf Course Extension,Sector 66,Apartment,2,1392,3.0,21519,Under Construction,Unfurnished,New Launch,7,Resale,12,South-West,Yes,2024-08-10,78.0,2024.0,8.0,Mid-range
+GUR107,2023-11-27,Birla Estates,Tier 1,Dwarka Expressway,Sector 37D,Apartment,3,1812,4.71,26009,Under Construction,Unfurnished,New Launch,9,New Launch,12,South-West,Yes,2024-01-15,49.0,2024.0,1.0,Mid-range
+GUR108,2021-06-29,Paras Buildtech,Tier 2,DLF City,DLF Phase 3,Apartment,4,2496,7.0,28035,Ready to Move,Fully Furnished,2-5 Years,9,Resale,8,South,No,,,,,Premium
+GUR109,2025-06-11,Signature Global,Tier 3,Golf Course Extension,Sector 62,Apartment,4,2576,6.55,25433,Ready to Move,Fully Furnished,0-2 Years,8,New Launch,34,South-East,Yes,2025-10-05,116.0,2025.0,10.0,Premium
+GUR110,2025-04-25,Godrej Properties,Tier 1,Dwarka Expressway,Sector 37D,Villa,5,6690,32.29,48270,Under Construction,Unfurnished,New Launch,7,New Launch,33,North,Yes,2025-06-25,61.0,2025.0,6.0,Ultra-luxury
+GUR111,2025-08-30,M3M,Tier 1,Golf Course Road,Sector 43,Apartment,4,2428,13.71,56446,Under Construction,Fully Furnished,New Launch,10,New Launch,9,North-East,Yes,2026-02-23,177.0,2026.0,2.0,Premium
+GUR112,2024-06-12,Central Park,Tier 2,New Gurgaon,Sector 82,Villa,6,7068,13.79,19507,Under Construction,Unfurnished,New Launch,10,Resale,17,South,Yes,2024-07-04,22.0,2024.0,7.0,Premium
+GUR113,2025-04-20,Vatika Group,Tier 2,New Gurgaon,Sector 92,Apartment,4,2756,3.8,13794,Under Construction,Fully Furnished,New Launch,7,New Launch,20,South-West,No,,,,,Mid-range
+GUR114,2021-05-30,Tata Housing,Tier 1,Southern Peripheral Road,Sector 69,Apartment,2,1274,2.28,17924,Under Construction,Semi-Furnished,New Launch,10,Resale,24,East,Yes,2021-09-10,103.0,2021.0,9.0,Mid-range
+GUR115,2022-10-16,Tata Housing,Tier 1,Golf Course Extension,Sector 66,Apartment,2,1124,3.22,28645,Under Construction,Semi-Furnished,New Launch,10,New Launch,13,West,Yes,2022-12-10,55.0,2022.0,12.0,Mid-range
+GUR116,2023-10-18,Mahindra Lifespaces,Tier 2,New Gurgaon,Sector 92,Apartment,2,1300,1.52,11713,Ready to Move,Semi-Furnished,5-10 Years,5,Resale,19,North,Yes,2024-01-13,87.0,2024.0,1.0,Mid-range
+GUR117,2025-10-02,Godrej Properties,Tier 1,Golf Course Road,Sector 54,Penthouse,5,5435,43.16,79414,Ready to Move,Unfurnished,2-5 Years,8,New Launch,33,South-West,Yes,2025-12-29,88.0,2025.0,12.0,Ultra-luxury
+GUR118,2025-04-15,Mapsko,Tier 3,New Gurgaon,Sector 85,Penthouse,4,3860,7.3,18922,Under Construction,Unfurnished,New Launch,6,Resale,33,South-East,Yes,2025-08-01,108.0,2025.0,8.0,Premium
+GUR119,2023-10-22,Sobha Ltd,Tier 1,Golf Course Road,Sector 42,Apartment,3,2046,9.6,46913,Ready to Move,Fully Furnished,5-10 Years,7,Resale,22,South-West,Yes,2024-04-11,172.0,2024.0,4.0,Premium
+GUR120,2024-12-22,Vatika Group,Tier 2,New Gurgaon,Sector 85,Apartment,4,2312,3.31,14303,Under Construction,Fully Furnished,New Launch,10,Resale,31,North-East,No,,,,,Mid-range
+GUR121,2024-09-04,Paras Buildtech,Tier 2,DLF City,DLF Phase 5,Apartment,3,1779,6.74,37883,Under Construction,Fully Furnished,New Launch,5,Resale,13,North,Yes,2025-02-12,161.0,2025.0,2.0,Premium
+GUR122,2023-06-23,Sobha Ltd,Tier 1,Sohna Road,Sector 33,Apartment,4,2992,6.2,20732,Under Construction,Fully Furnished,New Launch,10,Resale,34,South,No,,,,,Premium
+GUR123,2024-02-23,Mahindra Lifespaces,Tier 2,Sohna Road,Sector 33,Studio,1,835,1.73,20718,Under Construction,Fully Furnished,New Launch,8,New Launch,31,South,Yes,2024-09-09,199.0,2024.0,9.0,Mid-range
+GUR124,2022-05-20,Godrej Properties,Tier 1,Sohna Road,Sector 49,Independent Floor,4,2412,4.27,17691,Under Construction,Semi-Furnished,New Launch,7,New Launch,8,South-East,Yes,2022-12-05,199.0,2022.0,12.0,Mid-range
+GUR125,2023-03-20,Pyramid,Tier 3,DLF City,DLF Phase 3,Apartment,2,1246,3.68,29502,Ready to Move,Unfurnished,10+ Years,6,Resale,35,North-East,Yes,2023-08-04,137.0,2023.0,8.0,Mid-range
+GUR126,2024-02-26,Emaar India,Tier 1,Southern Peripheral Road,Sector 71,Penthouse,4,4096,14.23,34742,Ready to Move,Semi-Furnished,2-5 Years,9,New Launch,7,West,Yes,2024-06-25,120.0,2024.0,6.0,Premium
+GUR127,2021-01-11,Bestech,Tier 2,New Gurgaon,Sector 83,Apartment,2,1486,1.46,9835,Under Construction,Fully Furnished,New Launch,6,Resale,35,North,Yes,2021-02-17,37.0,2021.0,2.0,Mid-range
+GUR128,2021-12-25,Signature Global,Tier 3,Dwarka Expressway,Sector 106,Studio,1,803,1.05,13030,Ready to Move,Unfurnished,5-10 Years,9,Resale,7,North-West,No,,,,,Mid-range
+GUR129,2022-08-06,Central Park,Tier 2,Dwarka Expressway,Sector 37D,Independent Floor,3,1857,2.67,14355,Ready to Move,Fully Furnished,2-5 Years,6,New Launch,12,North,No,,,,,Mid-range
+GUR130,2025-02-17,Conscient,Tier 2,Sohna Road,Sector 49,Apartment,4,2852,5.91,20725,Under Construction,Unfurnished,New Launch,8,Resale,9,South-West,Yes,2025-08-22,186.0,2025.0,8.0,Premium
+GUR131,2022-10-25,M3M,Tier 1,Golf Course Extension,Sector 61,Apartment,3,1902,5.46,28716,Ready to Move,Fully Furnished,5-10 Years,7,Resale,30,North-East,Yes,2022-11-24,30.0,2022.0,11.0,Premium
+GUR132,2021-11-24,ROF Group,Tier 3,Dwarka Expressway,Sector 37D,Independent Floor,4,2320,2.54,10935,Under Construction,Semi-Furnished,New Launch,6,Resale,30,North-West,Yes,2022-01-12,49.0,2022.0,1.0,Mid-range
+GUR133,2023-05-02,Pyramid,Tier 3,Southern Peripheral Road,Sector 72,Villa,4,5960,12.71,21329,Ready to Move,Unfurnished,10+ Years,8,Resale,4,South,Yes,2023-08-17,107.0,2023.0,8.0,Premium
+GUR134,2024-03-18,Birla Estates,Tier 1,New Gurgaon,Sector 83,Apartment,2,1448,2.31,15965,Under Construction,Semi-Furnished,New Launch,7,Resale,33,South-East,Yes,2024-04-16,29.0,2024.0,4.0,Mid-range
+GUR135,2023-07-25,Paras Buildtech,Tier 2,New Gurgaon,Sector 82,Independent Floor,4,2220,2.42,10884,Ready to Move,Semi-Furnished,2-5 Years,9,New Launch,5,North,Yes,2023-08-20,26.0,2023.0,8.0,Mid-range
+GUR136,2021-05-22,M3M,Tier 1,Dwarka Expressway,Sector 102,Independent Floor,4,2944,5.24,17794,Under Construction,Semi-Furnished,New Launch,7,Resale,35,West,Yes,2021-09-10,111.0,2021.0,9.0,Premium
+GUR137,2024-08-31,Emaar India,Tier 1,DLF City,DLF Phase 3,Apartment,2,1472,7.91,53702,Ready to Move,Semi-Furnished,0-2 Years,10,New Launch,35,South-East,No,,,,,Premium
+GUR138,2025-08-14,Conscient,Tier 2,Sohna Road,Sector 33,Studio,1,725,1.26,17325,Ready to Move,Semi-Furnished,0-2 Years,10,New Launch,27,North-West,Yes,2025-10-31,78.0,2025.0,10.0,Mid-range
+GUR139,2021-08-15,Sobha Ltd,Tier 1,Southern Peripheral Road,Sector 70,Villa,5,6160,12.87,20901,Ready to Move,Unfurnished,0-2 Years,9,Resale,35,East,No,,,,,Premium
+GUR140,2023-02-12,Vatika Group,Tier 2,Sohna Road,Sector 48,Independent Floor,4,2580,3.31,12829,Under Construction,Semi-Furnished,New Launch,5,Resale,32,East,Yes,2023-06-25,133.0,2023.0,6.0,Mid-range
+GUR141,2022-09-24,Signature Global,Tier 3,New Gurgaon,Sector 92,Studio,1,878,0.76,8610,Under Construction,Unfurnished,New Launch,10,New Launch,31,East,No,,,,,Low-range
+GUR142,2021-01-05,Puri Constructions,Tier 3,Golf Course Road,Sector 53,Apartment,2,1300,3.15,24200,Ready to Move,Unfurnished,10+ Years,8,Resale,5,South,Yes,2021-01-20,15.0,2021.0,1.0,Mid-range
+GUR143,2021-12-14,Tata Housing,Tier 1,Dwarka Expressway,Sector 106,Penthouse,4,4780,11.51,24075,Under Construction,Fully Furnished,New Launch,8,New Launch,20,North-West,Yes,2022-06-27,195.0,2022.0,6.0,Premium
+GUR144,2022-10-18,Birla Estates,Tier 1,Southern Peripheral Road,Sector 70,Villa,4,4788,14.63,30559,Ready to Move,Unfurnished,10+ Years,8,Resale,3,South-West,Yes,2023-04-20,184.0,2023.0,4.0,Premium
+GUR145,2021-12-05,Signature Global,Tier 3,Dwarka Expressway,Sector 113,Apartment,4,2956,4.02,13599,Ready to Move,Unfurnished,5-10 Years,4,Resale,30,South,No,,,,,Mid-range
+GUR146,2021-12-30,Emaar India,Tier 1,Golf Course Road,Sector 42,Apartment,2,1430,4.67,32629,Ready to Move,Unfurnished,2-5 Years,7,Resale,21,South-East,Yes,2022-04-10,101.0,2022.0,4.0,Mid-range
+GUR147,2021-07-27,Tulip Infratech,Tier 3,Southern Peripheral Road,Sector 70,Apartment,4,2600,2.6,9987,Under Construction,Semi-Furnished,New Launch,5,New Launch,31,South-East,No,,,,,Mid-range
+GUR148,2023-09-24,Mapsko,Tier 3,DLF City,DLF Phase 4,Apartment,3,1971,5.65,28648,Ready to Move,Unfurnished,0-2 Years,6,Resale,25,North-West,No,,,,,Premium
+GUR149,2023-06-05,Sobha Ltd,Tier 1,Sohna Road,Sector 49,Apartment,4,2280,4.26,18664,Under Construction,Semi-Furnished,New Launch,9,New Launch,10,East,Yes,2023-10-12,129.0,2023.0,10.0,Mid-range
+GUR150,2023-08-31,Adani Realty,Tier 2,Golf Course Road,Sector 53,Apartment,3,1842,7.31,39665,Ready to Move,Fully Furnished,0-2 Years,7,Resale,16,North-West,Yes,2023-11-20,81.0,2023.0,11.0,Premium
